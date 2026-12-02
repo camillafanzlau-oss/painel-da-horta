@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Painel da horta</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Painel da horta</h1>
+    <section class="cartao">
+      <h2>Umidade do solo</h2>
+      <p id="umidade">45%</p>
+      <p id="bomba">Bomba desligada</p>
+      <label for="controle">Simular o sensor</label>
+      <input id="controle" type="range" min="0" max="100" value="45">
+    </section>
+  </main>
+  <script src="src/bomba.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>
